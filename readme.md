@@ -55,6 +55,7 @@ I've been testing with windows 11 client (LTSC 2024 25H2) and these scripts may 
 # log into the windows gui after the machine reboots itself
 # connect over ssh (or locally) and run:
 $env:OP_SERVICE_ACCOUNT_TOKEN = '<token>'
+$env:FNOX_AGE_KEY = '<token>'
 . C:\users\chris\unattend\unattend.ps1; unattend 2
 
 # manual step: drivers
@@ -97,7 +98,7 @@ rm amecli.zip
 
 - moved the drivers func from unattend1 just before update_all, into unattend2's mise bootstrap packages apply
 - moved many scoop installs from unattend1.cfg_scoop to unattend2's mise bootstrap packages apply
-    - are any of these scoop installs silently assumed in any of the intervening functions? sd, rg, etc?
+  - are any of these scoop installs silently assumed in any of the intervening functions? sd, rg, etc?
 
 - [ ] drivers
   - [x] detect cpu, install chipset drivers

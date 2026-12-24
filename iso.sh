@@ -5,14 +5,16 @@ set -uo pipefail
 sdir=$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]:-$0}")")
 
 function _deps {
-	echo 'attempting to install deps: dra, 7zip, genisoimage'
-	brew install dra
-	sudo apt install -y 7zip genisoimage
+	echo 'attempting to install deps: soar, 7zip, genisoimage'
+	# sudo apt install -y 7zip genisoimage
+	# brew install soar
+	# mise use 7z
+	# sudo dnf install -ygenisoimage
 }
 
 function _unpack {
 	declare src_iso=${1}
-	declare iso_unpacked=${2:-"$sdir\iso"}
+	declare iso_unpacked=${2:-"$sdir/iso"}
 
 	7z x "$src_iso" -o"$iso_unpacked"
 }
@@ -35,7 +37,8 @@ function _pkg {
 
 	if [ ! -f amecli.zip ]; then
 		echo 'downloading ame cli from github release to amecli.zip'
-		dra download -s 'CLI-Standalone.zip' -o amecli.zip Ameliorated-LLC/trusted-uninstaller-cli
+		#		dra download -s 'CLI-Standalone.zip' -o amecli.zip Ameliorated-LLC/trusted-uninstaller-cli
+		soar download --github Ameliorated-LLC/trusted-uninstaller-cli -g CLI-Standalone.zip -o amecli.zip
 	fi
 	if [ ! -d "$src_repo/amecli" ]; then
 		echo "unzipping ame cli into $src_repo/amecli"
@@ -88,8 +91,7 @@ commands:
         pkg [repo] [unpacked_iso_path] [iso_output_path] [bool: clean]
         pkg ./ ./iso ./auto_win.iso true (default)
     deps
-        Install dependency packages used by the `pkg` command (dra, 7zip)
-        The command attempts to install using brew and apt package managers, but you can install these however you'd like
+        Attempt to install dependency packages used by the `pkg` command
 END
 }
 

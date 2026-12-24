@@ -10,23 +10,23 @@ steps {
   //   ["shellcheck"] = Builtins.shellcheck
 
   ["pkl_format"] = Builtins.pkl_format
-  ["pkl"] = (Builtins.pkl) {
-    glob = "*.pkl"
-    fix = new Script {
-      linux = "pkl eval {{files}} >/dev/null"
-      windows = "pkl eval {{files}}"
-    }
-  }
-  ["just"] = (Builtins.just_format) {
-    fix = new Script {
-      linux =
-        """
-        xargs -d'
-          ' -I {} -- just --fmt --unstable --justfile {}
-        """
-      windows = "just --fmt --unstable"
-    }
-  }
+  //   ["pkl"] = (Builtins.pkl) {
+  //     glob = "*.pkl"
+  //     fix = new Script {
+  //       linux = "pkl eval {{files}} >/dev/null"
+  //       windows = "pkl eval {{files}}"
+  //     }
+  //   }
+  //   ["just"] = (Builtins.just_format) {
+  //     fix = new Script {
+  //       linux =
+  //         """
+  //         xargs -d'
+  //           ' -I {} -- just --fmt --unstable --justfile {}
+  //         """
+  //       windows = "just --fmt --unstable"
+  //     }
+  //   }
   ["mise"] = Builtins.mise
 
   ["check_case_conflict"] = Builtins.check_case_conflict

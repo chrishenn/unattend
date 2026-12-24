@@ -1,11 +1,12 @@
 [tools]
+"github:oxc-project/oxc" = { version = "latest", version_prefix = "oxfmt_v" }
 hk = "latest"
 pkl = "latest"
 shellcheck = "latest"
 shfmt = "latest"
-oxfmt = "latest"
 shellharden = "latest"
 just = "latest"
+7z = { version = "latest", lazy = true }
 
 [env]
 REPO = "{{ config_root | absolute }}"
