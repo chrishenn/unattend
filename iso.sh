@@ -25,6 +25,8 @@ function _pkg {
 	declare iso_packed=${3:-"$sdir/auto_win.iso"}
 	declare clean=${4:-true}
 
+	# todo: check here for iso_unpacked existing and exit with help if no
+
 	dst="$iso_unpacked/sources/\$OEM\$/\$1/Users/Default/unattend/"
 	if "$clean"; then
 		echo "cleaning repo files from unpacked iso"
@@ -37,7 +39,6 @@ function _pkg {
 
 	if [ ! -f amecli.zip ]; then
 		echo 'downloading ame cli from github release to amecli.zip'
-		#		dra download -s 'CLI-Standalone.zip' -o amecli.zip Ameliorated-LLC/trusted-uninstaller-cli
 		soar download --github Ameliorated-LLC/trusted-uninstaller-cli -g CLI-Standalone.zip -o amecli.zip
 	fi
 	if [ ! -d "$src_repo/amecli" ]; then

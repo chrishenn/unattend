@@ -26,6 +26,7 @@ windows:
     scoop_app:
       - mise
       - extras/vcredist2022
-      - chris/openshell
       - chris/ssh
       - chris/epatcher
+# todo: existing custom config file is busted
+#      - chris/openshell
