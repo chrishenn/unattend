@@ -99,7 +99,23 @@ rm amecli.zip
 
 - update ltsc base image
 - update autounattend.xml from schneegans
-- update playbook from privacy+ 
+- update playbook from privacy+
+- update broken scoops with custom settings
+- scoop: set cmdpal autostart
+- explorer tweak: bottom bar
+    - off: show files from office.com
+    - off: hide empty drives
+    - off: hide folder merge conflicts
+    - off: show sync provider notifications
+    - off: use sharing wizard
+    - off: show pop-up description for folder and desktop items
+    - on: compact view
+    - on: show all folders
+    - on: expand to current
+    - there's an interaction between openshell and explorerpatcher, where an openshell status bar is unhideable in file explorer
+- taskbar
+    - never: combine taskbar buttons and hide labels
+    - never: show smaller app icons
 
 for whatever reason, scoop installer didn't add itself to path on one machine, and then randomly succeeded normally
 on another machine - there's some asinine race condition with some first-time setup process, and it would be REALLY NICE

@@ -77,7 +77,7 @@ function tweak_explorer {
     lmcu $stem 'TaskbarSd' 'DWord' 0
     lmcu $stem 'LaunchTo' 'DWORD' 1 # {1: thispc, 2: quick access, 3: undocumented (downloads?)}
     lmcu $stem 'Start_TrackDocs' 'DWORD' 0
-    lmcu $stem 'StartShownOnUpgrade' 'DWORD' 1
+    lmcu $stem 'StartShownOnUpgrade' 'DWORD' 0
 
     $stem = '\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer'
     lmcu $stem 'EnableAutoTray' 'DWORD' 0
