@@ -1,5 +1,5 @@
 [tools]
-"github:oxc-project/oxc" = { version = "latest", version_prefix = "oxfmt_v", lazy = true }
+"github:oxc-project/oxc" = { version = "latest", version_prefix = "oxfmt_v", lazy = true, lazy_bins = ["oxfmt"] }
 hk = { version = "latest", lazy = true }
 pkl = { version = "latest", lazy = true }
 shellcheck = { version = "latest", lazy = true }
