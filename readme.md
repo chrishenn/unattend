@@ -97,6 +97,10 @@ rm amecli.zip
 
 ## todo
 
+- update ltsc base image
+- update autounattend.xml from schneegans
+- update playbook from privacy+ 
+
 for whatever reason, scoop installer didn't add itself to path on one machine, and then randomly succeeded normally
 on another machine - there's some asinine race condition with some first-time setup process, and it would be REALLY NICE
 to figure out what it is. Good luck dingus
