@@ -45,7 +45,7 @@ I've been testing with windows 11 client (LTSC 2024 25H2) and these scripts may 
 # (bash) package a bootable iso image, including scripts and configs from the local repo
 ./iso.sh pkg
 
-# disable secure boot on the target system
+# new: you can leave secure boot enabled! what fun
 # remove drives that you do not want wiped
 # boot from iso
 # the unattend.xml should launch this on first login:
@@ -96,6 +96,10 @@ rm amecli.zip
 ```
 
 ## todo
+
+for whatever reason, scoop installer didn't add itself to path on one machine, and then randomly succeeded normally
+on another machine - there's some asinine race condition with some first-time setup process, and it would be REALLY NICE
+to figure out what it is. Good luck dingus
 
 - moved the drivers func from unattend1 just before update_all, into unattend2's mise bootstrap packages apply
 - moved many scoop installs from unattend1.cfg_scoop to unattend2's mise bootstrap packages apply

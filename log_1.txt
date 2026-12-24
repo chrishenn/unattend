@@ -1,0 +1,393 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261224132438
+Username: DESKTOP-26Q0048\chris
+RunAs User: DESKTOP-26Q0048\chris
+Configuration Name: 
+Machine: DESKTOP-26Q0048 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -ExecutionPolicy Unrestricted -NoProfile -File C:\Windows\Setup\Scripts\FirstLogon.ps1
+Process ID: 8888
+PSVersion: 5.1.26100.5074
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.5074
+BuildVersion: 10.0.26100.5074
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+cfg yml
+
+global options: 
+Name                           Value                                                                                   
+----                           -----                                                                                   
+playbook                       C:\users\chris\unattend\playbook                                                        
+cfgfile                        C:\users\chris\unattend\cfg.yml                                                         
+lib                            C:\users\chris\unattend\lib                                                             
+amecli                         C:\users\chris\unattend\amecli\TrustedUninstaller.CLI.exe                               
+ameargs                                                                                                                
+log                            C:\users\chris\unattend\log_1.txt                                                       
+cfg                            {shares, scoop_base, scoop_bucket, autologin...}                                        
+repo                           C:\users\chris\unattend                                                                 
+sdio                           C:\users\chris\unattend\lib\sdio.txt
+
+main 1 start
+tweak security
+tweak network
+tweak power
+tweak explorer
+tweak graphics
+tweak control panel settings
+tweak misc
+cfg mntshare
+cfg scoop
+scoop_base: installing scoop
+PS>TerminatingError(New-TimeSpan): "A positional parameter cannot be found that accepts argument '$null'."
+Scoop uses Git to update itself. Run 'scoop install git' and try again.
+PS>TerminatingError(): "System error."
+7z2606-x64.msi (1.9 MB) [>                                                                                    ]   0%
+7z2606-x64.msi (1.9 MB) [=====================================================================================] 100%
+
+Checking hash of [36m7z2606-x64.msi[0m...
+OK.
+Extracting [36m7z2606-x64.msi[0m...
+Done.
+Linking ~\scoop\apps\7zip\current => ~\scoop\apps\7zip\26.06
+Creating shortcut for 7-Zip\7-Zip File Manager (7zFM.exe)
+Creating shortcut for 7-Zip\7-Zip Help (7-zip.chm)
+Persisting Codecs
+Persisting Formats
+Running post_install script...
+Done.
+'7zip' (26.06) was installed successfully!
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [>                                                               ]   0%
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [==========>                                                     ]  17%
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [===================>                                            ]  32%
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [==============================>                                 ]  49%
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [=========================================>                      ]  66%
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [====================================================>           ]  83%
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [==============================================================> ]  99%
+PortableGit-2.56.1.2-64-bit.7z.exe (66.4 MB) [================================================================] 100%
+
+Checking hash of [36mPortableGit-2.56.1.2-64-bit.7z.exe[0m...
+OK.
+Extracting [36mPortableGit-2.56.1.2-64-bit.7z.exe[0m...
+Done.
+Running pre_install script...
+Done.
+Linking ~\scoop\apps\git\current => ~\scoop\apps\git\2.56.1.2
+Creating shortcut for Git\Git Bash (git-bash.exe)
+Creating shortcut for Git\Git CMD (git-cmd.exe)
+Creating shortcut for Git\Git GUI (git-gui.exe)
+Running post_install script...
+Done.
+'git' (2.56.1.2) was installed successfully!
+aria2-1.37.0-win-64bit-build1.zip (2.4 MB) [>                                                                 ]   0%
+aria2-1.37.0-win-64bit-build1.zip (2.4 MB) [==================================================================] 100%
+
+Checking hash of [36maria2-1.37.0-win-64bit-build1.zip[0m...
+OK.
+Extracting [36maria2-1.37.0-win-64bit-build1.zip[0m...
+Done.
+Linking ~\scoop\apps\aria2\current => ~\scoop\apps\aria2\1.37.0-1
+'aria2' (1.37.0-1) was installed successfully!
+Starting download with aria2...
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 87a77f|OK  |    40MiB/s|C:/Users/chris/scoop/cache/dark#3.14.1#e838800.zip
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36mdark-3.14.1.zip[0m...
+OK.
+Extracting [36mdark-3.14.1.zip[0m...
+Done.
+Linking ~\scoop\apps\dark\current => ~\scoop\apps\dark\3.14.1
+'dark' (3.14.1) was installed successfully!
+Starting download with aria2...
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 116e83|OK  |    13MiB/s|C:/Users/chris/scoop/cache/innounp#2.72.0#826e29b.zip
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36minnounp-2.zip[0m...
+OK.
+Extracting [36minnounp-2.zip[0m...
+Done.
+Linking ~\scoop\apps\innounp\current => ~\scoop\apps\innounp\2.72.0
+'innounp' (2.72.0) was installed successfully!
+Starting download with aria2...
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 3eb360|OK  |   7.4MiB/s|C:/Users/chris/scoop/cache/lessmsi#2.12.14#27ac36d.zip
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36mlessmsi-v2.12.14.zip[0m...
+OK.
+Extracting [36mlessmsi-v2.12.14.zip[0m...
+Done.
+Linking ~\scoop\apps\lessmsi\current => ~\scoop\apps\lessmsi\2.12.14
+Creating shortcut for Less MSIérables (lessmsi-gui.exe)
+'lessmsi' (2.12.14) was installed successfully!
+Starting download with aria2...
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 4bfa1d|OK  |        n/a|C:/Users/chris/scoop/cache/sudo#0.2020.01.26#7cd9a23.ps1
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36msudo.ps1[0m...
+OK.
+Linking ~\scoop\apps\sudo\current => ~\scoop\apps\sudo\0.2020.01.26
+'sudo' (0.2020.01.26) was installed successfully!
+Starting download with aria2...
+Download: [#6ec7ad 55MiB/110MiB(50%) CN:5 DL:90MiB]
+Download: [#6ec7ad 107MiB/110MiB(97%) CN:2 DL:66MiB]
+Download: [#6ec7ad 109MiB/110MiB(99%) CN:1 DL:41MiB]
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 6ec7ad|OK  |    37MiB/s|C:/Users/chris/scoop/cache/pwsh#7.7.1#70b99d5.zip
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36mPowerShell-7.7.1-win-x64.zip[0m...
+OK.
+Extracting [36mPowerShell-7.7.1-win-x64.zip[0m...
+Done.
+Running pre_install script...
+Done.
+Linking ~\scoop\apps\pwsh\current => ~\scoop\apps\pwsh\7.7.1
+Creating shortcut for PowerShell Core (pwsh.exe)
+Persisting Microsoft.VSCode_profile.ps1
+Persisting Microsoft.PowerShell_profile.ps1
+Persisting profile.ps1
+Running post_install script...
+Done.
+'pwsh' (7.7.1) was installed successfully!
+'aria2-warning-enabled' has been set to 'false'
+Checking repo...
+OK.
+The extras bucket was added successfully.
+Checking repo...
+OK.
+The versions bucket was added successfully.
+Checking repo...
+OK.
+The nerd-fonts bucket was added successfully.
+Checking repo...
+OK.
+The chris bucket was added successfully.
+Updating Scoop...
+Updating Buckets...
+INFO  Converting 'main' bucket to git repo...
+The main bucket was removed successfully.
+Checking repo...
+OK.
+The main bucket was added successfully.
+Scoop was updated successfully!
+Starting download with aria2...
+Download: [#2b30e0 50MiB/95MiB(52%) CN:5 DL:79MiB]
+Download: [#2b30e0 81MiB/95MiB(85%) CN:3 DL:50MiB]
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 2b30e0|OK  |    37MiB/s|C:/Users/chris/scoop/cache/mise#2026.12.16#7e9704d.zip
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36mmise-v2026.12.16-windows-x64.zip[0m...
+OK.
+Extracting [36mmise-v2026.12.16-windows-x64.zip[0m...
+Done.
+Linking ~\scoop\apps\mise\current => ~\scoop\apps\mise\2026.12.16
+'mise' (2026.12.16) was installed successfully!
+Starting download with aria2...
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 0656d6|OK  |    34MiB/s|C:/Users/chris/scoop/cache/vcredist2022#14.52.37025.0#6b7b60f.exe
+Download: 4fdeb6|OK  |    57MiB/s|C:/Users/chris/scoop/cache/vcredist2022#14.52.37025.0#54d5de2.exe
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36mvc_redist.x86.exe[0m...
+OK.
+Checking hash of [36mvc_redist.x64.exe[0m...
+OK.
+Linking ~\scoop\apps\vcredist2022\current => ~\scoop\apps\vcredist2022\14.52.37025.0
+Running post_install script...
+Done.
+'vcredist2022' (14.52.37025.0) was installed successfully!
+Starting download with aria2...
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 34211c|OK  |    51MiB/s|C:/Users/chris/scoop/cache/ssh#10.4.0.0p1-Preview#a1820cb.zip
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36mOpenSSH-Win64.zip[0m...
+OK.
+Extracting [36mOpenSSH-Win64.zip[0m...
+Done.
+Running installer script...
+Created registry key: HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\sshd.exe
+Created registry value for sshd.exe to enable RedirectionGuard
+Created registry key: HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\ssh-agent.exe
+Created registry value for ssh-agent.exe to enable RedirectionGuard
+  [*] C:\Windows\System32\OpenSSH\moduli
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\moduli'.
+'BUILTIN\Users' now has Read access to 'C:\Windows\System32\OpenSSH\moduli'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' now has Read access to 'C:\Windows\System32\OpenSSH\moduli'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' now has Read access to 'C:\Windows\System32\OpenSSH\moduli'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\libcrypto.dll
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\libcrypto.dll'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\libcrypto.dll'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\libcrypto.dll'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\scp.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\scp.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\scp.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\scp.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\sftp-server.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\sftp-server.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sftp-server.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sftp-server.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\sftp.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\sftp.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sftp.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sftp.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh-add.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh-add.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-add.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-add.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh-agent.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh-agent.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-agent.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-agent.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh-keygen.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh-keygen.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-keygen.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-keygen.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh-keyscan.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh-keyscan.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-keyscan.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-keyscan.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh-pkcs11-helper.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh-pkcs11-helper.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-pkcs11-helper.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-pkcs11-helper.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh-shellhost.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh-shellhost.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-shellhost.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-shellhost.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh-sk-helper.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh-sk-helper.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-sk-helper.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh-sk-helper.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\ssh.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\ssh.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\ssh.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\sshd-auth.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\sshd-auth.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sshd-auth.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sshd-auth.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\sshd-session.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\sshd-session.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sshd-session.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sshd-session.exe'.
+      Repaired permissions
+
+  [*] C:\Windows\System32\OpenSSH\sshd.exe
+Inheritance is removed from 'C:\Windows\System32\OpenSSH\sshd.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sshd.exe'.
+'APPLICATION PACKAGE AUTHORITY\ALL RESTRICTED APPLICATION PACKAGES' has no more access to 'C:\Windows\System32\OpenSSH\sshd.exe'.
+      Repaired permissions
+
+sshd and ssh-agent services successfully installed
+Updated Machine PATH to include OpenSSH directory, restart/re-login required to take effect globally
+Done.
+Linking ~\scoop\apps\ssh\current => ~\scoop\apps\ssh\10.4.0.0p1-Preview
+'ssh' (10.4.0.0p1-Preview) was installed successfully!
+Starting download with aria2...
+Download: Download Results:
+Download: gid   |stat|avg speed  |path/URI
+Download: ======+====+===========+=======================================================
+Download: 045a80|OK  |    61MiB/s|C:/Users/chris/scoop/cache/epatcher#26100.9711.71.3#dac8375.exe
+Download: Status Legend:
+Download: (OK):download completed.
+
+Checking hash of [36mep_setup.exe[0m...
+OK.
+Running pre_install script...
+Done.
+Running installer script...
+reg : The operation completed successfully.
+At line:6 char:1
++ reg import "$bucketsdir\$bucket\scripts\epatcher\epatcher.reg"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The operation completed successfully.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Done.
+Linking ~\scoop\apps\epatcher\current => ~\scoop\apps\epatcher\26100.9711.71.3
+Running post_install script...
+
+
+WARNING: epatcher must be UNINSTALLED from an INTERACTIVE shell
+WARNING: epatcher WILL MODIFY YOUR TASKBAR IN SOME WAYS THAT ARE NOT REVERSED ON UNINSTALL
+
+For full settings application, import from epatcher gui: C:\Users\chris\scoop\buckets\chris\scripts\epatcher\epatcher.reg
+
+The ExplorerPatcher installer may have killed your desktop shell. This is normal.
+Please reboot to complete the installation
+
+Done.
+'epatcher' (26100.9711.71.3) was installed successfully!
+update
+PS>TerminatingError(Get-WindowsUpdate): "Exception from HRESULT: 0x80248007"
+Install-WindowsUpdate : Exception from HRESULT: 0x80248007
+At C:\Program Files\WindowsPowerShell\Modules\chplib\0.0.17\update.ps1:7 char:5
++     Install-WindowsUpdate -NotTitle OneDrive -AcceptAll -IgnoreReboot
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WindowsUpdate], COMException
+    + FullyQualifiedErrorId : System.Runtime.InteropServices.COMException,PSWindowsUpdate.GetWindowsUpdate
+activate
+main 1 done
+PS>$global:?
+True

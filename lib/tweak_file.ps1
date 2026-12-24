@@ -62,7 +62,10 @@ function file_misc {
 function file_pins (
     [string] $here
 ) {
-    # this had a race condition with user creation when run from unattend - probs run after first reboot
+    # todo: update these pinned folders?
+
+    # note: this had a race condition with user creation when run from unattend_1 - prob run after first reboot
+
     # unpin all from quick access. NOTE: this is the "frequent folders" namespace!
     $qa = new-object -com shell.application
     $pins = $qa.NameSpace('shell:::{3936E9E4-D92C-4EEE-A85A-BC16D5EA0819}').items() | where {$_.IsFolder -eq 'True'}
@@ -70,8 +73,9 @@ function file_pins (
         $pins.InvokeVerb('unpinfromhome')
     }
 
-    # create new home
-    $nhome = "C:\home\$env:user"
+    # home pins
+#    $nhome = "C:\home\$env:user"
+    $nhome = "$home"
     $homeps = @("$nhome\Projects", "$nhome\Documents", "$nhome\Downloads")
     foreach ($homep in $homeps) {
         [void](mkdir -force -ea 0 $homep)
@@ -79,5 +83,7 @@ function file_pins (
     foreach ($homep in $homeps) {
         $qa.NameSpace($homep).self.invokeverb('pintohome')
     }
-    $qa.NameSpace($here).self.invokeverb('pintohome')
+
+    # debugging: pin repo
+#    $qa.NameSpace($here).self.invokeverb('pintohome')
 }

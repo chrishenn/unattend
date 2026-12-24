@@ -174,7 +174,7 @@ function unattend2 ([hashtable] $opt) {
     file_reparsepoints
     file_clutter
     file_misc
-    file_pins $opt.repo
+#    file_pins $opt.repo
 
     bloat_alienware
     bloat_edgeupdate
@@ -182,14 +182,17 @@ function unattend2 ([hashtable] $opt) {
     bloat_waves
     bloat_gigabyte
 
-    startup_rm @('SecurityHealth', 'Volt Driver Control Panel Autostart', 'waves')
-    tray_hide 'universalaudio'
+    # todo: put volt startup_rm into its scoop
+#    startup_rm @('SecurityHealth', 'Volt Driver Control Panel Autostart', 'waves')
+    # todo: put this in the uavolt scoop
+#    tray_hide 'universalaudio'
     svc_user_rm
 
     pwr_dpst
     cfg_autologin $opt.cfgfile
     cfg_scoop_prv $opt.cfg $opt.cfgfile
 
+    # todo
     iex "& {$(irm https://raw.githubusercontent.com/chrishenn/bootstrap/main/init.ps1)} -hw_auto"
     & $opt.amecli $opt.playbook [string]$opt.ameargs
 
