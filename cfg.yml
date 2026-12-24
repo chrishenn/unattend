@@ -25,6 +25,7 @@ windows:
       - chris https://github.com/chrishenn/scoops
     scoop_app:
       - mise
+      - extras/vcredist2022
       - chris/openshell
       - chris/ssh
       - chris/epatcher

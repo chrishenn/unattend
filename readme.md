@@ -56,6 +56,7 @@ I've been testing with windows 11 client (LTSC 2024 25H2) and these scripts may 
 # connect over ssh (or locally) and run:
 $env:OP_SERVICE_ACCOUNT_TOKEN = '<token>'
 $env:FNOX_AGE_KEY = '<token>'
+$env:GITHUB_TOKEN = '<token>'
 . C:\users\chris\unattend\unattend.ps1; unattend 2
 
 # manual step: drivers
@@ -76,7 +77,7 @@ NOTE: if you replace line separators 'CRLF' with 'LF' in autounattend.xml, it wi
 debug: init the script's env
 
 ```powershell
-$repo = $env:REPO
+$repo = "C:\users\chris\unattend"
 $lib = "$repo\lib"
 . "$repo\unattend.ps1"
 . ${function:glob_src} $lib

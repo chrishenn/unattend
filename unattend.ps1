@@ -158,7 +158,6 @@ function unattend1 ([hashtable] $opt) {
 
     cfg_mntshare $opt.cfg
     cfg_scoop $opt.cfg
-    sec_pwsh
 
     update_all
     update_activate
@@ -169,6 +168,8 @@ function unattend1 ([hashtable] $opt) {
 
 function unattend2 ([hashtable] $opt) {
     write-host -f c 'main 2 start'
+    path_reload
+
     file_extensions
     file_reparsepoints
     file_clutter
@@ -188,12 +189,6 @@ function unattend2 ([hashtable] $opt) {
     pwr_dpst
     cfg_autologin $opt.cfgfile
     cfg_scoop_prv $opt.cfg $opt.cfgfile
-
-    # synced clock required for op to work - opcli used by mise bootstrap to render secrets
-    time_sync_enable
-    time_cf
-    time_tz_auto
-    time_sync
 
     iex "& {$(irm https://raw.githubusercontent.com/chrishenn/bootstrap/main/init.ps1)} -hw_auto"
     & $opt.amecli $opt.playbook [string]$opt.ameargs
